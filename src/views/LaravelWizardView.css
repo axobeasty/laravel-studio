@@ -1,0 +1,98 @@
+.wizard-view {
+  padding: 24px 32px;
+  max-width: 720px;
+}
+
+.wizard-header h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--vs-text-bright);
+  margin-bottom: 8px;
+}
+
+.wizard-header p {
+  color: var(--vs-text-muted);
+  font-size: 13px;
+}
+
+.wizard-steps-indicator {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0 16px;
+}
+
+.wizard-step-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--vs-border);
+  background: var(--vs-bg-tertiary);
+  color: var(--vs-text-muted);
+  font-size: 13px;
+}
+
+.wizard-step-dot.active {
+  background: var(--vs-accent);
+  border-color: var(--vs-accent);
+  color: #fff;
+}
+
+.wizard-step-dot.done {
+  background: var(--vs-bg-active);
+  color: var(--vs-success);
+}
+
+.wizard-body {
+  margin-bottom: 20px;
+}
+
+.wizard-hint {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.wizard-hint code {
+  font-family: var(--vs-font-mono);
+  color: var(--vs-orange);
+}
+
+.wizard-hint.warning {
+  color: var(--vs-warning);
+}
+
+.path-picker {
+  display: flex;
+  gap: 8px;
+}
+
+.path-picker input {
+  flex: 1;
+}
+
+.wizard-summary {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 8px 16px;
+  font-size: 13px;
+}
+
+.wizard-summary dt {
+  color: var(--vs-text-muted);
+}
+
+.wizard-summary dd {
+  color: var(--vs-text-bright);
+}
+
+.wizard-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.checkbox-row.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}

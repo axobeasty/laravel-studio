@@ -1,0 +1,114 @@
+.keybindings-section {
+  max-width: 720px;
+}
+
+.keybindings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.keybindings-header .section-title {
+  margin: 0;
+}
+
+.keybindings-hint {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.keybindings-hint kbd {
+  padding: 1px 5px;
+  background: var(--vs-bg-input);
+  border: 1px solid var(--vs-border);
+  border-radius: 2px;
+  font-family: var(--vs-font-mono);
+  font-size: 11px;
+}
+
+.keybindings-recording {
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  background: rgba(0, 122, 204, 0.15);
+  border: 1px solid var(--vs-accent);
+  border-radius: var(--vs-radius);
+  font-size: 13px;
+  color: var(--vs-accent-hover);
+}
+
+.keybindings-group {
+  margin-bottom: 20px;
+}
+
+.keybindings-category {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--vs-text-muted);
+  margin: 0 0 8px;
+}
+
+.keybindings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.keybindings-table th {
+  text-align: left;
+  padding: 6px 8px;
+  color: var(--vs-text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--vs-border);
+}
+
+.keybindings-table td {
+  padding: 8px;
+  border-bottom: 1px solid var(--vs-border);
+  vertical-align: middle;
+}
+
+.keybindings-table tr.recording td {
+  background: rgba(0, 122, 204, 0.08);
+}
+
+.keybinding-keys {
+  display: inline-block;
+  min-width: 80px;
+  padding: 3px 8px;
+  font-family: var(--vs-font-mono);
+  font-size: 12px;
+  background: var(--vs-bg-input);
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  color: var(--vs-text-bright);
+}
+
+.keybinding-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+
+.keybindings-section .btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.keybindings-section .btn-ghost {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--vs-text-muted);
+  padding: 4px 8px;
+}
+
+.keybindings-section .btn-ghost:hover {
+  background: var(--vs-bg-hover);
+  color: var(--vs-text);
+}

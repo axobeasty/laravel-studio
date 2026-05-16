@@ -1,0 +1,130 @@
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--vs-sidebar);
+  border-right: 1px solid var(--vs-border);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.sidebar-header {
+  padding: 10px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--vs-text-muted);
+  border-bottom: 1px solid var(--vs-border);
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.sidebar-hint {
+  padding: 12px 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--vs-text-muted);
+}
+
+.sidebar-steps {
+  list-style: none;
+  padding: 8px 0;
+}
+
+.sidebar-step {
+  padding: 8px 20px;
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  border-left: 2px solid transparent;
+}
+
+.sidebar-step:first-child {
+  color: var(--vs-accent);
+  border-left-color: var(--vs-accent);
+  background: rgba(0, 122, 204, 0.08);
+}
+
+.sidebar-tree {
+  list-style: none;
+  font-size: 13px;
+}
+
+.tree-item {
+  padding: 4px 8px;
+}
+
+.tree-label {
+  display: block;
+  padding: 4px 8px;
+  color: var(--vs-text);
+}
+
+.tree-leaf {
+  padding: 4px 8px 4px 24px;
+  color: var(--vs-text-muted);
+  cursor: pointer;
+}
+
+.tree-leaf:hover {
+  background: var(--vs-bg-hover);
+  color: var(--vs-text);
+}
+
+.sidebar-project {
+  width: 300px;
+}
+
+.sidebar-project .sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-refresh {
+  padding: 2px 8px;
+  font-size: 14px;
+  color: var(--vs-text-muted);
+}
+
+.sidebar-refresh:hover {
+  color: var(--vs-text-bright);
+}
+
+.sidebar-tree-wrap {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.settings-nav {
+  list-style: none;
+  padding: 4px 0;
+}
+
+.settings-nav-btn {
+  display: block;
+  width: 100%;
+  padding: 6px 16px;
+  font-size: 13px;
+  text-align: left;
+  color: var(--vs-text);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.settings-nav-btn:hover {
+  background: var(--vs-bg-hover);
+}
+
+.settings-nav-btn.active {
+  background: var(--vs-bg-active);
+  color: var(--vs-text-bright);
+}

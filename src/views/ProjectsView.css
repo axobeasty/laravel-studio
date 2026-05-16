@@ -1,0 +1,107 @@
+.projects-view {
+  padding: 24px 32px;
+  max-width: 640px;
+}
+
+.projects-view h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--vs-text-bright);
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  color: var(--vs-text-bright);
+  margin-bottom: 8px;
+}
+
+.project-path {
+  font-family: var(--vs-font-mono);
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  word-break: break-all;
+  margin-bottom: 16px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.projects-empty {
+  text-align: center;
+  padding: 32px;
+}
+
+.projects-empty p {
+  color: var(--vs-text-muted);
+  margin-bottom: 16px;
+}
+
+.projects-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.projects-header h2 {
+  margin: 0;
+}
+
+.projects-header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.projects-hint {
+  font-size: 13px;
+  color: var(--vs-text-muted);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.project-file-hint {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  margin-bottom: 12px;
+}
+
+.project-file-hint code {
+  color: var(--vs-orange);
+  font-family: var(--vs-font-mono);
+}
+
+.recent-list ul {
+  list-style: none;
+}
+
+.recent-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--vs-border);
+  transition: background 0.1s;
+}
+
+.recent-item:hover {
+  background: var(--vs-bg-hover);
+}
+
+.recent-item strong {
+  color: var(--vs-text-bright);
+  margin-bottom: 4px;
+}
+
+.recent-item span {
+  font-size: 11px;
+  font-family: var(--vs-font-mono);
+  color: var(--vs-text-muted);
+  word-break: break-all;
+}

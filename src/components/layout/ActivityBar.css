@@ -1,0 +1,53 @@
+.activity-bar {
+  width: var(--activitybar-width);
+  background: var(--vs-activitybar);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 8px;
+  border-right: 1px solid var(--vs-border);
+}
+
+.activity-item {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: var(--vs-text-muted);
+  transition: color 0.15s;
+}
+
+.activity-item:hover {
+  color: var(--vs-text-bright);
+}
+
+.activity-item.active {
+  color: var(--vs-text-bright);
+}
+
+.activity-item.active::before,
+.activity-item.open::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--vs-text-bright);
+}
+
+.activity-item.open:not(.active)::before {
+  background: var(--vs-accent);
+  opacity: 0.6;
+}
+
+.activity-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.activity-spacer {
+  flex: 1;
+}

@@ -1,0 +1,126 @@
+.menubar {
+  display: flex;
+  align-items: stretch;
+  height: var(--menubar-height);
+  background: var(--vs-bg-secondary);
+  border-bottom: 1px solid var(--vs-border);
+  padding: 0 4px;
+  flex-shrink: 0;
+  -webkit-app-region: no-drag;
+  user-select: none;
+  z-index: 100;
+}
+
+.menubar-root {
+  position: relative;
+}
+
+.menubar-trigger {
+  height: var(--menubar-height);
+  padding: 0 10px;
+  font-size: 13px;
+  color: var(--vs-text);
+  border-radius: var(--vs-radius);
+  transition: background 0.1s;
+}
+
+.menubar-trigger:hover,
+.menubar-trigger.open {
+  background: var(--vs-bg-hover);
+  color: var(--vs-text-bright);
+}
+
+.menubar-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 240px;
+  max-width: 360px;
+  margin: 2px 0 0;
+  padding: 4px 0;
+  background: var(--vs-bg-tertiary);
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  list-style: none;
+  z-index: 200;
+}
+
+.menubar-dropdown-sub {
+  top: -4px;
+  left: 100%;
+  margin-left: 2px;
+}
+
+.menubar-item {
+  position: relative;
+}
+
+.menubar-item.has-submenu:hover > .menubar-dropdown-sub {
+  display: block;
+}
+
+.menubar-dropdown-sub {
+  display: none;
+}
+
+.menubar-item.has-submenu:hover > .menubar-dropdown-sub,
+.menubar-item.has-submenu:focus-within > .menubar-dropdown-sub {
+  display: block;
+}
+
+.menubar-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 6px 20px 6px 28px;
+  font-size: 13px;
+  color: var(--vs-text);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.menubar-entry:hover:not(:disabled) {
+  background: var(--vs-accent);
+  color: var(--vs-text-bright);
+}
+
+.menubar-entry:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.menubar-entry-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.menubar-shortcut {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  margin-left: auto;
+}
+
+.menubar-entry:hover:not(:disabled) .menubar-shortcut {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.menubar-sep {
+  height: 1px;
+  margin: 4px 8px;
+  background: var(--vs-border);
+}
+
+.menubar-arrow {
+  font-size: 9px;
+  margin-left: 8px;
+  opacity: 0.7;
+}
+
+.menubar-item.has-submenu > .menubar-entry {
+  padding-right: 12px;
+}

@@ -1,0 +1,40 @@
+:root {
+  /* Visual Studio Dark+ inspired palette */
+  --vs-bg: #1e1e1e;
+  --vs-bg-secondary: #252526;
+  --vs-bg-tertiary: #2d2d30;
+  --vs-bg-hover: #2a2d2e;
+  --vs-bg-active: #37373d;
+  --vs-bg-input: #3c3c3c;
+  --vs-border: #3f3f46;
+  --vs-border-focus: #007acc;
+  --vs-text: #cccccc;
+  --vs-text-muted: #858585;
+  --vs-text-bright: #ffffff;
+  --vs-accent: #007acc;
+  --vs-accent-hover: #1c97ea;
+  --vs-success: #4ec9b0;
+  --vs-warning: #dcdcaa;
+  --vs-error: #f48771;
+  --vs-purple: #c586c0;
+  --vs-blue: #569cd6;
+  --vs-green: #6a9955;
+  --vs-orange: #ce9178;
+  --vs-titlebar: #323233;
+  --vs-activitybar: #333333;
+  --vs-sidebar: #252526;
+  --vs-statusbar: #007acc;
+  --vs-statusbar-text: #ffffff;
+  --vs-tab-active: #1e1e1e;
+  --vs-tab-inactive: #2d2d2d;
+  --vs-scrollbar: #424242;
+  --vs-font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --vs-font-mono: 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+  --vs-radius: 3px;
+  --titlebar-height: 32px;
+  --menubar-height: 30px;
+  --activitybar-width: 48px;
+  --sidebar-width: 280px;
+  --statusbar-height: 22px;
+  --panel-header-height: 28px;
+}

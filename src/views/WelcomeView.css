@@ -1,0 +1,65 @@
+.welcome-view {
+  padding: 48px 64px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.welcome-hero h1 {
+  font-size: 42px;
+  font-weight: 300;
+  color: var(--vs-text-bright);
+  margin-bottom: 12px;
+}
+
+.welcome-tagline {
+  font-size: 16px;
+  color: var(--vs-text-muted);
+  line-height: 1.6;
+  max-width: 640px;
+}
+
+.welcome-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.welcome-card {
+  text-align: left;
+  padding: 20px;
+  background: var(--vs-bg-secondary);
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.welcome-card:hover {
+  border-color: var(--vs-accent);
+  background: var(--vs-bg-hover);
+}
+
+.welcome-card-icon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.welcome-card strong {
+  display: block;
+  color: var(--vs-text-bright);
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.welcome-card span:last-child {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  line-height: 1.5;
+}
+
+.welcome-footer {
+  margin-top: 48px;
+  font-size: 12px;
+  color: var(--vs-text-muted);
+}

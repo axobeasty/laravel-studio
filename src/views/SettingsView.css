@@ -1,0 +1,72 @@
+.settings-view {
+  padding: 24px 32px;
+  max-width: 760px;
+}
+
+.settings-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  line-height: 1.5;
+}
+
+.settings-view h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--vs-text-bright);
+  margin-bottom: 20px;
+}
+
+.settings-section {
+  margin-bottom: 16px;
+}
+
+.requirement-row {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--vs-border);
+  align-items: flex-start;
+}
+
+.requirement-row:last-child {
+  border-bottom: none;
+}
+
+.req-status {
+  font-size: 18px;
+  width: 24px;
+}
+
+.req-status.ok {
+  color: var(--vs-success);
+}
+
+.req-status.fail {
+  color: var(--vs-error);
+}
+
+.req-version {
+  display: block;
+  font-size: 11px;
+  color: var(--vs-text-muted);
+  margin-top: 4px;
+  font-family: var(--vs-font-mono);
+}
+
+.req-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--vs-accent);
+}
+
+.settings-about {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vs-text-muted);
+}
+
+.settings-about strong {
+  color: var(--vs-text-bright);
+}

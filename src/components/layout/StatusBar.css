@@ -1,0 +1,29 @@
+.statusbar {
+  height: var(--statusbar-height);
+  background: var(--vs-statusbar);
+  color: var(--vs-statusbar-text);
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 12px;
+  gap: 12px;
+}
+
+.status-item {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 400px;
+}
+
+.status-item.ok::after {
+  content: '';
+}
+
+.status-item.err {
+  color: #ffb4a8;
+}
+
+.status-spacer {
+  flex: 1;
+}

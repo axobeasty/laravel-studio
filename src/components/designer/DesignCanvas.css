@@ -1,0 +1,296 @@
+.design-canvas-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--vs-bg);
+  padding: 16px;
+  overflow: auto;
+}
+
+.design-canvas {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.4);
+  color: #333;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.canvas-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  background: #f3f3f3;
+  border-bottom: 1px solid #ddd;
+  font-size: 12px;
+  color: #666;
+}
+
+.canvas-count {
+  font-size: 11px;
+  color: #999;
+}
+
+.design-canvas.preview-only .canvas-toolbar {
+  background: #e8f4fc;
+}
+
+.canvas-live-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.canvas-preview {
+  flex: 1;
+  padding: 24px;
+}
+
+.canvas-empty {
+  text-align: center;
+  color: #999;
+  padding: 80px 24px;
+  font-size: 14px;
+}
+
+.canvas-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  position: relative;
+}
+
+.canvas-block:hover {
+  border-color: #007acc44;
+}
+
+.canvas-block.selected {
+  border-color: #007acc;
+  background: #007acc0a;
+}
+
+.canvas-block.dragging {
+  opacity: 0.7;
+}
+
+.block-handle {
+  cursor: grab;
+  color: #999;
+  font-size: 12px;
+  padding: 4px;
+  user-select: none;
+}
+
+.block-preview {
+  flex: 1;
+  min-width: 0;
+}
+
+.block-delete {
+  opacity: 0;
+  color: #c00;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.canvas-block:hover .block-delete,
+.canvas-block.selected .block-delete {
+  opacity: 1;
+}
+
+.preview-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.preview-p {
+  margin: 0;
+  color: #555;
+}
+
+.preview-btn {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.preview-img-placeholder {
+  background: #eee;
+  padding: 40px;
+  text-align: center;
+  border-radius: 8px;
+  color: #888;
+}
+
+.preview-input {
+  width: 100%;
+  max-width: 320px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.preview-nav {
+  display: flex;
+  gap: 20px;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.preview-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  max-width: 280px;
+}
+
+.preview-card p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.preview-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.preview-cols > div {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.preview-muted {
+  color: #999;
+  font-size: 12px;
+}
+
+.preview-hero {
+  padding: 48px 24px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.preview-hero h1 {
+  font-size: 2rem;
+  margin: 0 0 8px;
+}
+
+.preview-hero p {
+  margin: 0 0 16px;
+  opacity: 0.9;
+}
+
+.preview-btn-light {
+  background: #fff !important;
+  color: #333 !important;
+}
+
+.preview-btn-secondary {
+  background: #4b5563 !important;
+}
+
+.preview-btn-outline {
+  background: transparent !important;
+  color: #2563eb !important;
+  border: 2px solid #2563eb;
+}
+
+.preview-section {
+  padding: 24px;
+  border: 1px dashed #ddd;
+  margin-bottom: 8px;
+}
+
+.preview-link {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.preview-img-round {
+  border-radius: 8px;
+}
+
+.preview-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.preview-field input,
+.preview-field textarea {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.preview-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+  color: #666;
+}
+
+.preview-cols-3 {
+  grid-template-columns: 1fr 1fr 1fr !important;
+}
+
+.preview-list {
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.preview-alert {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.preview-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.preview-hr-dashed {
+  border-style: dashed;
+}
+
+.preview-container {
+  border: 2px dashed #ccc;
+  padding: 24px;
+  text-align: center;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.preview-card-img {
+  height: 100px;
+  background-size: cover;
+  background-position: center;
+  margin: -16px -16px 12px;
+}

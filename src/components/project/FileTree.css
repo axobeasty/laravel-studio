@@ -1,0 +1,76 @@
+.file-tree {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.file-tree-children {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.file-tree-item {
+  margin: 0;
+}
+
+.file-tree-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 3px 8px;
+  text-align: left;
+  font-size: 12px;
+  color: var(--vs-text);
+  border-radius: var(--vs-radius);
+}
+
+.file-tree-row:hover {
+  background: var(--vs-bg-hover);
+}
+
+.file-tree-row.selected {
+  background: var(--vs-accent);
+  color: #fff;
+}
+
+.file-tree-row.selected .file-tree-icon {
+  filter: none;
+}
+
+.file-tree-chevron {
+  width: 12px;
+  font-size: 8px;
+  color: var(--vs-text-muted);
+  flex-shrink: 0;
+}
+
+.file-tree-row.selected .file-tree-chevron {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.file-tree-spacer {
+  visibility: hidden;
+}
+
+.file-tree-icon {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.file-tree-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-tree-empty {
+  padding: 4px 8px 4px 28px;
+  font-size: 11px;
+  color: var(--vs-text-muted);
+  font-style: italic;
+}

@@ -1,0 +1,136 @@
+.project-panel {
+  padding: 20px 28px;
+  max-width: 900px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.project-empty-state {
+  max-width: 640px;
+}
+
+.project-empty-state h2 {
+  color: var(--vs-text-bright);
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.project-error {
+  color: var(--vs-error);
+  font-size: 13px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.project-empty-state code {
+  color: var(--vs-orange);
+  font-family: var(--vs-font-mono);
+}
+
+.project-panel-header h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--vs-text-bright);
+  margin-bottom: 6px;
+}
+
+.project-panel-header p {
+  font-size: 13px;
+  color: var(--vs-text-muted);
+  margin-bottom: 20px;
+}
+
+.project-panel-path {
+  font-family: var(--vs-font-mono);
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.project-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  padding: 14px;
+}
+
+.stat-label {
+  display: block;
+  font-size: 11px;
+  color: var(--vs-text-muted);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.stat-card strong {
+  color: var(--vs-text-bright);
+  font-size: 15px;
+}
+
+.stat-small {
+  font-size: 12px !important;
+  font-family: var(--vs-font-mono);
+}
+
+.project-section {
+  margin-bottom: 16px;
+}
+
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.module-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.module-tags li {
+  padding: 4px 10px;
+  background: var(--vs-bg-tertiary);
+  border-radius: 12px;
+  font-size: 12px;
+  color: var(--vs-accent);
+}
+
+.meta-dates p {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  margin-bottom: 4px;
+}
+
+.meta-dates span {
+  color: var(--vs-text);
+}
+
+.project-settings-footer {
+  margin-top: 8px;
+}
+
+.selected-file-path {
+  display: block;
+  font-size: 12px;
+  padding: 10px;
+  background: var(--vs-bg);
+  border-radius: var(--vs-radius);
+  margin-bottom: 12px;
+  word-break: break-all;
+}
+
+.explorer-actions {
+  margin-top: 8px;
+}
+
+.explorer-hint {
+  color: var(--vs-text-muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}

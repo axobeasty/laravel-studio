@@ -1,0 +1,71 @@
+.file-explorer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.file-explorer-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--vs-border);
+  flex-shrink: 0;
+}
+
+.file-explorer-toolbar button {
+  width: 28px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  border-radius: var(--vs-radius);
+  color: var(--vs-text);
+}
+
+.file-explorer-toolbar button:hover:not(:disabled) {
+  background: var(--vs-bg-hover);
+}
+
+.file-explorer-toolbar button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.context-menu {
+  position: fixed;
+  z-index: 900;
+  min-width: 200px;
+  background: var(--vs-bg-secondary);
+  border: 1px solid var(--vs-border);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  border-radius: var(--vs-radius);
+  padding: 4px 0;
+  list-style: none;
+}
+
+.context-menu li.sep {
+  height: 1px;
+  background: var(--vs-border);
+  margin: 4px 0;
+}
+
+.context-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 16px;
+  font-size: 13px;
+  color: var(--vs-text);
+}
+
+.context-menu button:hover {
+  background: var(--vs-accent);
+  color: #fff;
+}

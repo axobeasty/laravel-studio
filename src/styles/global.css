@@ -1,0 +1,232 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--vs-font);
+  font-size: 13px;
+  color: var(--vs-text);
+  background: var(--vs-bg);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--vs-text);
+  background: var(--vs-bg-input);
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  padding: 4px 8px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--vs-border-focus);
+}
+
+input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--vs-accent);
+  cursor: pointer;
+}
+
+label {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vs-scrollbar);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4e4e4e;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.main-area {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.content-panel {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--vs-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.content-panel > * {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.content-panel-fill > * {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-panel-fill {
+  padding: 0;
+}
+
+/* Shared UI */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--vs-radius);
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.btn-primary {
+  background: var(--vs-accent);
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--vs-accent-hover);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--vs-bg-tertiary);
+  border: 1px solid var(--vs-border);
+  color: var(--vs-text);
+}
+
+.btn-secondary:hover {
+  background: var(--vs-bg-hover);
+}
+
+.section-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--vs-text-muted);
+  margin-bottom: 8px;
+}
+
+.card {
+  background: var(--vs-bg-secondary);
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  padding: 16px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--vs-border);
+}
+
+.checkbox-row:last-child {
+  border-bottom: none;
+}
+
+.checkbox-row .label-block {
+  flex: 1;
+}
+
+.checkbox-row .label-block strong {
+  display: block;
+  color: var(--vs-text-bright);
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.checkbox-row .label-block span {
+  font-size: 12px;
+  color: var(--vs-text-muted);
+  line-height: 1.4;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--vs-text-muted);
+  font-size: 12px;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 6px 10px;
+}
+
+.log-output {
+  font-family: var(--vs-font-mono);
+  font-size: 12px;
+  background: #0d0d0d;
+  border: 1px solid var(--vs-border);
+  border-radius: var(--vs-radius);
+  padding: 12px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 240px;
+  overflow-y: auto;
+  color: var(--vs-green);
+}
